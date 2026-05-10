@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgentDial | Brand</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --black: #080808;
+    --black-2: #0f0f0f;
+    --black-3: #161616;
+    --black-4: #1e1e1e;
+    --black-5: #272727;
+    --green-bright: #b8f7a0;
+    --green-mid: #7ee85e;
+    --green-dim: #4a9e38;
+    --green-muted: #2a5c1f;
+    --green-ghost: #162e10;
+    --white: #f5f5f0;
+    --white-dim: #a8a89e;
+    --white-ghost: #4a4a45;
+    --border: rgba(184,247,160,0.12);
+    --border-strong: rgba(184,247,160,0.25);
+  }
+
+  html { font-size: 16px; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--black);
+    color: var(--white);
+    line-height: 1.7;
+    padding: 0;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* PAGE LAYOUT */
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 48px 120px;
+  }
+
+  /* HEADER */
+  .doc-header {
+    border-bottom: 0.5px solid var(--border-strong);
+    padding-bottom: 48px;
+    margin-bottom: 72px;
+  }
+
+  .doc-eyebrow {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--green-mid);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .doc-eyebrow::after {
+    content: '';
+    flex: 1;
+    height: 0.5px;
+    background: var(--border);
+    max-width: 60px;
+  }
+
+  .doc-title {
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    color: var(--white);
+    margin-bottom: 20px;
+  }
+
+  .doc-title span {
+    color: var(--green-bright);
+  }
+
+  .doc-subtitle {
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--white-dim);
+    max-width: 520px;
+    line-height: 1.7;
+  }
+
+  .doc-meta {
+    margin-top: 32px;
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .meta-pill {
+    font-size: 11px;
+    font-weight: 500;
+    padding: 5px 14px;
+    border: 0.5px solid var(--border-strong);
+    border-radius: 20px;
+    color: var(--white-dim);
+    letter-spacing: 0.04em;
+  }
+
+  /* SECTIONS */
+  .section {
+    margin-bottom: 80px;
+  }
+
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 36px;
+  }
+
+  .section-num {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--green-dim);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    padding-top: 2px;
+  }
+
+  .section-title {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--white);
+    line-height: 1.2;
+  }
+
+  .section-divider {
+    height: 0.5px;
+    background: var(--border);
+    margin-bottom: 80px;
+  }
+
+  /* POSITIONING STATEMENT */
+  .positioning-block {
+    background: var(--black-3);
+    border: 0.5px solid var(--border-strong);
+    border-radius: 16px;
+    padding: 40px 44px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .positioning-block::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--green-mid), transparent);
+  }
+
+  .positioning-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--green-dim);
+    margin-bottom: 16px;
+  }
+
+  .positioning-statement {
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--white);
+    line-height: 1.35;
+    margin-bottom: 20px;
+  }
+
+  .positioning-statement em {
+    color: var(--green-bright);
+    font-style: normal;
+  }
+
+  .positioning-sub {
+    font-size: 14px;
+    color: var(--white-dim);
+    line-height: 1.7;
+    max-width: 560px;
+  }
+
+
+  /* OFFER PRICING */
+  .offer-pricing {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 0.5px solid var(--border);
+  }
+
+  .offer-price-main {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--white);
+    letter-spacing: -0.03em;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+
+  .offer-card.hero .offer-price-main {
+    color: var(--green-bright);
+  }
+
+  .offer-price-split {
+    font-size: 11px;
+    color: var(--white-dim);
+    font-weight: 500;
+    margin-bottom: 10px;
+    letter-spacing: 0.01em;
+  }
+
+  .offer-price-phases {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .offer-phase {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+
+  .offer-phase-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--white-ghost);
+    white-space: nowrap;
+    min-width: 52px;
+  }
+
+  .offer-phase-amount {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--white-dim);
+  }
+
+  .offer-phase-desc {
+    font-size: 11px;
+    color: var(--white-ghost);
+  }
+
+  .offer-retainer-note {
+    margin-top: 10px;
+    font-size: 11px;
+    color: var(--white-ghost);
+    font-style: italic;
+    line-height: 1.5;
+  }
+
+  /* OFFERS */
+  .offer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .offer-card {
+    background: var(--black-3);
+    border: 0.5px solid var(--border);
+    border-radius: 12px;
+    padding: 28px 24px;
+    position: relative;
+    transition: border-color 0.2s;
+  }
+
+  .offer-card.hero {
+    border-color: var(--green-dim);
+    background: var(--green-ghost);
+  }
+
+  .offer-hero-badge {
+    display: inline-block;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--green-bright);
+    background: var(--green-muted);
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+  }
+
+  .offer-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 10px;
+    letter-spacing: -0.01em;
+  }
+
+  .offer-tagline {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--green-mid);
+    margin-bottom: 12px;
+    line-height: 1.5;
+  }
+
+  .offer-desc {
+    font-size: 13px;
+    color: var(--white-dim);
+    line-height: 1.65;
+  }
+
+  /* ICP PROFILES */
+  .icp-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .icp-card {
+    background: var(--black-3);
+    border: 0.5px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+  }
+
+  .icp-tag {
+    display: inline-block;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+  }
+
+  .icp-tag.re { background: rgba(56,138,221,0.15); color: #7ab8f5; }
+  .icp-tag.sol { background: rgba(239,159,39,0.15); color: #f5c76a; }
+
+  .icp-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 6px;
+    letter-spacing: -0.01em;
+  }
+
+  .icp-role {
+    font-size: 12px;
+    color: var(--white-dim);
+    margin-bottom: 20px;
+  }
+
+  .icp-section-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--white-ghost);
+    margin-bottom: 8px;
+    margin-top: 18px;
+  }
+
+  .icp-section-label:first-of-type {
+    margin-top: 0;
+  }
+
+  .monologue {
+    font-size: 13px;
+    color: var(--white-dim);
+    line-height: 1.65;
+    font-style: italic;
+    border-left: 2px solid var(--green-ghost);
+    padding-left: 14px;
+  }
+
+  .icp-body {
+    font-size: 13px;
+    color: var(--white-dim);
+    line-height: 1.65;
+  }
+
+  .shared-truth {
+    background: var(--black-3);
+    border: 0.5px solid var(--border-strong);
+    border-radius: 12px;
+    padding: 24px 28px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .shared-truth-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .shared-truth-text {
+    font-size: 14px;
+    color: var(--white-dim);
+    line-height: 1.7;
+  }
+
+  .shared-truth-text strong {
+    color: var(--white);
+    font-weight: 600;
+  }
+
+  /* AWARENESS */
+  .awareness-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .awareness-row {
+    display: grid;
+    grid-template-columns: 200px 1fr auto;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .awareness-label {
+    font-size: 13px;
+    color: var(--white-dim);
+    font-weight: 400;
+  }
+
+  .awareness-bar-wrap {
+    height: 4px;
+    background: var(--black-5);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+
+  .awareness-bar-fill {
+    height: 100%;
+    border-radius: 2px;
+    background: var(--green-mid);
+    transition: width 1s ease;
+  }
+
+  .awareness-pct {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--green-mid);
+    white-space: nowrap;
+  }
+
+  .awareness-note {
+    font-size: 13px;
+    color: var(--white-dim);
+    line-height: 1.7;
+    padding: 20px 24px;
+    background: var(--black-3);
+    border-radius: 10px;
+    border-left: 2px solid var(--green-muted);
+    margin-top: 24px;
+  }
+
+  .awareness-note strong {
+    color: var(--green-bright);
+    font-weight: 600;
+  }
+
+  /* VILLAIN */
+  .villain-block {
+    background: var(--black-3);
+    border: 0.5px solid rgba(226,75,74,0.3);
+    border-radius: 16px;
+    padding: 36px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .villain-block::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(226,75,74,0.5), transparent);
+  }
+
+  .villain-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #e24b4a;
+    margin-bottom: 12px;
+  }
+
+  .villain-name {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--white);
+    letter-spacing: -0.03em;
+    margin-bottom: 16px;
+    line-height: 1.1;
+  }
+
+  .villain-desc {
+    font-size: 14px;
+    color: var(--white-dim);
+    line-height: 1.75;
+    max-width: 680px;
+  }
+
+  .villain-desc strong {
+    color: var(--white);
+    font-weight: 600;
+  }
+
+  .villain-stats {
+    display: flex;
+    gap: 32px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+  }
+
+  .villain-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .villain-stat-num {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--green-bright);
+    letter-spacing: -0.03em;
+    line-height: 1;
+  }
+
+  .villain-stat-label {
+    font-size: 11px;
+    color: var(--white-dim);
+    font-weight: 400;
+  }
+
+  /* HUMAN TOUCH */
+  .human-block {
+    background: var(--green-ghost);
+    border: 0.5px solid var(--green-muted);
+    border-radius: 16px;
+    padding: 36px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .human-block::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--green-mid), transparent);
+  }
+
+  .human-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--green-mid);
+    margin-bottom: 12px;
+  }
+
+  .human-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+  }
+
+  .human-title em {
+    color: var(--green-bright);
+    font-style: normal;
+  }
+
+  .human-desc {
+    font-size: 14px;
+    color: var(--white-dim);
+    line-height: 1.75;
+    max-width: 640px;
+  }
+
+  .human-flow {
+    display: flex;
+    gap: 0;
+    margin-top: 28px;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 2px;
+  }
+
+  .human-step {
+    flex: 1;
+    min-width: 140px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 8px;
+    padding: 16px 18px;
+  }
+
+  .human-step-num {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--green-dim);
+    margin-bottom: 6px;
+  }
+
+  .human-step-text {
+    font-size: 13px;
+    color: var(--white);
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  .human-step-sub {
+    font-size: 11px;
+    color: var(--white-dim);
+    margin-top: 4px;
+    line-height: 1.5;
+  }
+
+  /* OBJECTIONS */
+  .objection-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .objection-item {
+    border: 0.5px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .objection-q {
+    display: grid;
+    grid-template-columns: 28px 1fr;
+    gap: 16px;
+    align-items: start;
+    padding: 22px 24px;
+    background: var(--black-3);
+  }
+
+  .objection-num {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--white-ghost);
+    padding-top: 2px;
+  }
+
+  .objection-text {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--white);
+    line-height: 1.45;
+  }
+
+  .objection-truth {
+    font-size: 12px;
+    color: var(--white-dim);
+    margin-top: 5px;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+
+  .objection-a {
+    padding: 18px 24px 22px 68px;
+    background: var(--black-4);
+    border-top: 0.5px solid var(--border);
+  }
+
+  .objection-a-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--green-dim);
+    margin-bottom: 8px;
+  }
+
+  .objection-a-text {
+    font-size: 13px;
+    color: var(--white-dim);
+    line-height: 1.7;
+  }
+
+  .objection-a-text strong {
+    color: var(--green-bright);
+    font-weight: 600;
+  }
+
+  /* PILLARS */
+  .pillar-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .pillar-card {
+    background: var(--black-3);
+    border: 0.5px solid var(--border);
+    border-radius: 12px;
+    padding: 28px 24px;
+  }
+
+  .pillar-num {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--green-dim);
+    margin-bottom: 10px;
+  }
+
+  .pillar-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 10px;
+    letter-spacing: -0.01em;
+  }
+
+  .pillar-line {
+    font-size: 13px;
+    color: var(--green-mid);
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 10px;
+  }
+
+  .pillar-desc {
+    font-size: 12px;
+    color: var(--white-dim);
+    line-height: 1.65;
+  }
+
+  /* CONTENT FRAMEWORK */
+  .content-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .content-card {
+    background: var(--black-3);
+    border: 0.5px solid var(--border);
+    border-radius: 12px;
+    padding: 24px 20px;
+  }
+
+  .content-video-num {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--green-dim);
+    margin-bottom: 10px;
+  }
+
+  .content-fn {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 6px;
+    letter-spacing: -0.01em;
+  }
+
+  .content-hook {
+    font-size: 12px;
+    color: var(--green-mid);
+    font-style: italic;
+    margin-bottom: 10px;
+    line-height: 1.5;
+  }
+
+  .content-desc {
+    font-size: 12px;
+    color: var(--white-dim);
+    line-height: 1.65;
+  }
+
+  /* VOICE */
+  .voice-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .voice-col-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  .voice-col-label.never { color: #e24b4a; }
+  .voice-col-label.always { color: var(--green-mid); }
+
+  .voice-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .voice-list li {
+    font-size: 13px;
+    color: var(--white-dim);
+    line-height: 1.6;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .voice-list li::before {
+    content: '—';
+    color: var(--white-ghost);
+    flex-shrink: 0;
+    font-size: 12px;
+    margin-top: 2px;
+  }
+
+  /* FOOTER */
+  .doc-footer {
+    border-top: 0.5px solid var(--border);
+    padding-top: 40px;
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: gap;
+    gap: 16px;
+  }
+
+  .footer-brand {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--green-bright);
+    letter-spacing: -0.01em;
+  }
+
+  .footer-note {
+    font-size: 11px;
+    color: var(--white-ghost);
+  }
+
+  @media (max-width: 700px) {
+    .page { padding: 48px 24px 80px; }
+    .offer-grid { grid-template-columns: 1fr; }
+    .icp-grid { grid-template-columns: 1fr; }
+    .awareness-row { grid-template-columns: 1fr; }
+    .pillar-grid { grid-template-columns: 1fr; }
+    .content-grid { grid-template-columns: 1fr; }
+    .voice-grid { grid-template-columns: 1fr; }
+    .objection-a { padding-left: 24px; }
+  }
+
+  /* ── RESPONSIVE ─────────────────────────────────────────────── */
+
+  /* Desktop: ensure page never exceeds max-width and centers */
+  @media (min-width: 901px) {
+    .page { padding: 80px 48px 120px; }
+  }
+
+  /* Tablet */
+  @media (max-width: 900px) {
+    .page { padding: 60px 36px 100px; }
+    .offer-grid { grid-template-columns: 1fr; gap: 12px; }
+    .villain-stats { grid-template-columns: repeat(2, 1fr); }
+    .content-grid { grid-template-columns: 1fr; gap: 12px; }
+    .pillar-grid { grid-template-columns: 1fr; gap: 12px; }
+    .voice-grid { grid-template-columns: 1fr; gap: 24px; }
+    .icp-grid { grid-template-columns: 1fr; gap: 16px; }
+    .human-flow { grid-template-columns: 1fr; gap: 12px; }
+  }
+
+  /* Mobile large */
+  @media (max-width: 700px) {
+    .page { padding: 48px 24px 80px; }
+    .doc-title { font-size: clamp(28px, 8vw, 42px); }
+    .positioning-block { padding: 28px 24px; }
+    .villain-block { padding: 28px 24px; }
+    .human-block { padding: 28px 24px; }
+    .awareness-row { grid-template-columns: 1fr auto; gap: 12px 16px; }
+    .awareness-label { grid-column: 1 / -1; }
+    .awareness-bar-wrap { grid-column: 1; }
+    .awareness-pct { grid-column: 2; align-self: center; }
+    .objection-a { padding-left: 24px; }
+    .section-title { font-size: 18px; }
+    .doc-meta { gap: 8px; }
+    .meta-pill { font-size: 10px; padding: 4px 10px; }
+  }
+
+  /* Mobile small */
+  @media (max-width: 480px) {
+    .page { padding: 36px 18px 60px; }
+    .villain-stats { grid-template-columns: 1fr; gap: 20px; }
+    .positioning-statement { font-size: 20px; }
+    .human-title { font-size: 18px; }
+    .objection-q { flex-direction: column; gap: 6px; }
+    .objection-num { min-width: auto; }
+    .doc-footer { flex-direction: column; align-items: flex-start; gap: 8px; }
+    .section-header { gap: 10px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="doc-header">
+    <div class="doc-eyebrow">AgentDial — Internal Brand Document</div>
+    <h1 class="doc-title">Everything the brand<br><span>stands for.</span></h1>
+    <p class="doc-subtitle">A complete reference document. ICP, psychology, objections, offer positioning, content framework, and brand voice. Built to make every script, caption, and piece of content consistent and sharp.</p>
+    <div class="doc-meta">
+      <span class="meta-pill">Real estate agents</span>
+      <span class="meta-pill">Solar installers</span>
+      <span class="meta-pill">US Sun Belt focus</span>
+      <span class="meta-pill">3 videos/week</span>
+      <span class="meta-pill">Dial Guard — hero product</span>
+    </div>
+  </div>
+
+  <!-- POSITIONING -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2 class="section-title">Core positioning</h2>
+    </div>
+    <div class="positioning-block">
+      <div class="positioning-label">The one sentence that drives everything</div>
+      <div class="positioning-statement">You handle who you can.<br><em>AgentDial handles who you couldn't —</em><br>before it's too late.</div>
+      <div class="positioning-sub">AgentDial is not a replacement for the human touch — the best relationships are built by people, and that will always be true. Agents and installers still pick up every call they want to. The system is there around the clock, catching every call they couldn't get to — fast enough that those leads don't walk out the door while the owner is busy doing their actual job.</div>
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- OFFERS -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2 class="section-title">The offer — three tiers</h2>
+    </div>
+    <div class="offer-grid">
+      <div class="offer-card">
+        <div class="offer-name">Night Watch</div>
+        <div class="offer-tagline">"You've got the day covered. I've got your nights."</div>
+        <div class="offer-desc">After-hours only. Handles evenings, weekends, and holidays. For operators who manage daytime well but are bleeding leads when they're off the clock.</div>
+        <div class="offer-pricing">
+          <div class="offer-price-main">$5,000</div>
+          <div class="offer-price-split">2 installments · 4-month engagement</div>
+          <div class="offer-price-phases">
+            <div class="offer-phase">
+              <span class="offer-phase-label">Phase 1</span>
+              <span class="offer-phase-amount">$2,500</span>
+              <span class="offer-phase-desc">setup fee · months 1–2</span>
+            </div>
+            <div class="offer-phase">
+              <span class="offer-phase-label">Phase 2</span>
+              <span class="offer-phase-amount">$2,500</span>
+              <span class="offer-phase-desc">remaining · months 3–4</span>
+            </div>
+          </div>
+          <div class="offer-retainer-note">After month 4 → monthly retainer (TBD)</div>
+        </div>
+      </div>
+      <div class="offer-card hero">
+        <div class="offer-hero-badge">Hero offer — lead with this</div>
+        <div class="offer-name">Dial Guard</div>
+        <div class="offer-tagline">"You pick up what you can. I pick up what you couldn't — fast enough it doesn't matter."</div>
+        <div class="offer-desc">After-hours coverage plus daytime gap coverage — catching the calls missed during showings, roof installs, negotiations, and meetings. The offer no competitor has named. This is the differentiation.</div>
+        <div class="offer-pricing">
+          <div class="offer-price-main">$5,700</div>
+          <div class="offer-price-split">2 installments · 4-month engagement</div>
+          <div class="offer-price-phases">
+            <div class="offer-phase">
+              <span class="offer-phase-label">Phase 1</span>
+              <span class="offer-phase-amount">$2,800</span>
+              <span class="offer-phase-desc">setup fee · months 1–2</span>
+            </div>
+            <div class="offer-phase">
+              <span class="offer-phase-label">Phase 2</span>
+              <span class="offer-phase-amount">$2,900</span>
+              <span class="offer-phase-desc">remaining · months 3–4</span>
+            </div>
+          </div>
+          <div class="offer-retainer-note">After month 4 → monthly retainer (TBD)</div>
+        </div>
+      </div>
+      <div class="offer-card">
+        <div class="offer-name">Full Dial</div>
+        <div class="offer-tagline">"You focus on closing. Everything else is handled."</div>
+        <div class="offer-desc">Full around-the-clock coverage, no exceptions. For high-volume operators who want zero manual intervention across all hours.</div>
+        <div class="offer-pricing">
+          <div class="offer-price-main">$6,000</div>
+          <div class="offer-price-split">2 installments · 4-month engagement</div>
+          <div class="offer-price-phases">
+            <div class="offer-phase">
+              <span class="offer-phase-label">Phase 1</span>
+              <span class="offer-phase-amount">$3,000</span>
+              <span class="offer-phase-desc">setup fee · months 1–2</span>
+            </div>
+            <div class="offer-phase">
+              <span class="offer-phase-label">Phase 2</span>
+              <span class="offer-phase-amount">$3,000</span>
+              <span class="offer-phase-desc">remaining · months 3–4</span>
+            </div>
+          </div>
+          <div class="offer-retainer-note">After month 4 → monthly retainer (TBD)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- ICP -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Who we're talking to</h2>
+    </div>
+    <div class="icp-grid">
+      <div class="icp-card">
+        <div class="icp-tag re">Real estate</div>
+        <div class="icp-name">The Solo Agent</div>
+        <div class="icp-role">US Sun Belt · Solo or 2-person team · Zillow/Facebook ad spend</div>
+        <div class="icp-section-label">Their Tuesday</div>
+        <div class="icp-body">9am prospecting. 11am showing. 1pm another showing. 3pm contract review. Phone's been ringing all day. They'll "get to it later." They genuinely believe they're responsive.</div>
+        <div class="icp-section-label">Their internal monologue</div>
+        <div class="monologue">"I call people back same day. That's better than most agents." — They don't know the Zillow lead moved on in 8 minutes. They think same-day is a competitive advantage. It's not.</div>
+        <div class="icp-section-label">What keeps them up</div>
+        <div class="icp-body">Spending $2k/month on leads that go nowhere. Missing the Saturday 7pm call. Knowing they lost something but not knowing exactly what or when.</div>
+      </div>
+      <div class="icp-card">
+        <div class="icp-tag sol">Solar</div>
+        <div class="icp-name">The Installer/Owner</div>
+        <div class="icp-role">Residential solar · 3–15 person crew · High-ticket close ($20k–$30k)</div>
+        <div class="icp-section-label">Their Tuesday</div>
+        <div class="icp-body">On a roof by 7am. Phone rings at 10am — can't stop, it's a safety issue. Lead calls 3 other companies. Fastest one books the site visit. That was a $22k job gone.</div>
+        <div class="icp-section-label">Their internal monologue</div>
+        <div class="monologue">"I tried a chatbot once. It was terrible. My clients want a real person." — Not wrong about the bad bot. Wrong about the conclusion. The bad bot isn't the only option.</div>
+        <div class="icp-section-label">What keeps them up</div>
+        <div class="icp-body">Competitors with bigger teams answering faster. Leads going cold between 5pm Friday and 8am Monday. Google ad spend with disappearing ROI.</div>
+      </div>
+    </div>
+    <div class="shared-truth">
+      <div class="shared-truth-icon">→</div>
+      <div class="shared-truth-text"><strong>Shared reality across both ICPs:</strong> They're not negligent. They're good at their job. The problem is leads don't wait for their job to finish. The agent is in a showing. The installer is on a roof. Both are being professional — and both are losing leads because of it. That's the story. That's the hook. That's AgentDial.</div>
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- AWARENESS -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Where they are in awareness</h2>
+    </div>
+    <div class="awareness-list">
+      <div class="awareness-row">
+        <div class="awareness-label">Problem aware</div>
+        <div class="awareness-bar-wrap"><div class="awareness-bar-fill" style="width:85%"></div></div>
+        <div class="awareness-pct">High</div>
+      </div>
+      <div class="awareness-row">
+        <div class="awareness-label">Solution aware (automation exists)</div>
+        <div class="awareness-bar-wrap"><div class="awareness-bar-fill" style="width:50%"></div></div>
+        <div class="awareness-pct">Medium</div>
+      </div>
+      <div class="awareness-row">
+        <div class="awareness-label">Product aware (Dial Guard exists)</div>
+        <div class="awareness-bar-wrap"><div class="awareness-bar-fill" style="width:12%"></div></div>
+        <div class="awareness-pct">Very low</div>
+      </div>
+    </div>
+    <div class="awareness-note">
+      <strong>Content implication:</strong> Don't open with the offer. Open with the problem — specific, visual, and painful. Then show that a system can solve it. Then, only then, make the Dial Guard visible. The content journey mirrors their awareness journey.
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- VILLAIN -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <h2 class="section-title">The villain</h2>
+    </div>
+    <div class="villain-block">
+      <div class="villain-label">What every piece of content fights against</div>
+      <div class="villain-name">The Daytime Gap</div>
+      <div class="villain-desc">
+        The industry myth that being available "during business hours" is enough. It isn't. <strong>44% of real estate leads come in outside business hours. 62% of solar inquiries happen after hours.</strong> And even during business hours — while you're in a showing, on a roof, in a negotiation — your phone is ringing. Nobody's answering. The lead calls the next company. <strong>That's the gap. Not negligence. Not laziness. Just the physical reality of doing your job.</strong> AgentDial seals it.
+      </div>
+      <div class="villain-stats">
+        <div class="villain-stat">
+          <div class="villain-stat-num">15hrs</div>
+          <div class="villain-stat-label">Average real estate lead response time</div>
+        </div>
+        <div class="villain-stat">
+          <div class="villain-stat-num">78%</div>
+          <div class="villain-stat-label">Buyers go with the first agent who responds</div>
+        </div>
+        <div class="villain-stat">
+          <div class="villain-stat-num">$7,500+</div>
+          <div class="villain-stat-label">Lost commission per missed real estate lead</div>
+        </div>
+        <div class="villain-stat">
+          <div class="villain-stat-num">$5k–$9k</div>
+          <div class="villain-stat-label">Gross profit lost per missed solar call — before referrals</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- HUMAN TOUCH -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">06</span>
+      <h2 class="section-title">The human touch philosophy</h2>
+    </div>
+    <div class="human-block">
+      <div class="human-label">The belief that runs through everything</div>
+      <div class="human-title">The best relationships are built by people.<br><em>AgentDial exists to protect that.</em></div>
+      <div class="human-desc">Gabriel believes in the human touch. Always has. The system isn't built to replace the agent or the installer — it's built to make sure no lead is lost while they're busy being great at their job. You still pick up every call you can. You still build the relationship. The system holds the line across all hours, so when you do show up, you're showing up to a warm lead — not a lost one. Nobody loses. Nobody feels like a bot talked to their client. You just stop bleeding leads you never even knew you had.</div>
+      <div class="human-flow">
+        <div class="human-step">
+          <div class="human-step-num">You</div>
+          <div class="human-step-text">Pick up the calls you can</div>
+          <div class="human-step-sub">Build the relationship. Close the deal. Be the person.</div>
+        </div>
+        <div class="human-step">
+          <div class="human-step-num">The gap</div>
+          <div class="human-step-text">You're in a showing. On a roof. In a meeting.</div>
+          <div class="human-step-sub">Phone rings. You can't answer. This used to mean a lost lead.</div>
+        </div>
+        <div class="human-step">
+          <div class="human-step-num">AgentDial</div>
+          <div class="human-step-text">Catches who you couldn't — immediately</div>
+          <div class="human-step-sub">Qualifies, responds, holds. Warm lead waiting for you when you're done.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- OBJECTIONS -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">07</span>
+      <h2 class="section-title">Objections — every wall, mapped and answered</h2>
+    </div>
+    <div class="objection-list">
+
+      <div class="objection-item">
+        <div class="objection-q">
+          <div class="objection-num">01</div>
+          <div>
+            <div class="objection-text">"My clients want a real person."</div>
+            <div class="objection-truth">The strongest objection. Sounds principled. It's actually fear of looking impersonal — and it's valid.</div>
+          </div>
+        </div>
+        <div class="objection-a">
+          <div class="objection-a-label">Content answer</div>
+          <div class="objection-a-text"><strong>Agree, then flip.</strong> "Exactly. They get you — for everything you could've answered anyway. The leads I'm catching? You weren't getting to them in time regardless. I'm not taking your clients. I'm keeping them from going to your competitor while you're busy being good at your job."</div>
+        </div>
+      </div>
+
+      <div class="objection-item">
+        <div class="objection-q">
+          <div class="objection-num">02</div>
+          <div>
+            <div class="objection-text">"I tried a chatbot and it was terrible."</div>
+            <div class="objection-truth">Real experience. Most automations are generic, obviously robotic, and insulting to the caller. This objection is completely valid.</div>
+          </div>
+        </div>
+        <div class="objection-a">
+          <div class="objection-a-label">Content answer</div>
+          <div class="objection-a-text"><strong>Agree completely. Then differentiate specifically.</strong> "Most of them are bad. Here's exactly what makes this different." Show the Dial Guard in action. Show the handoff. Show what the caller actually experiences. Demonstration kills this objection — explanation never will.</div>
+        </div>
+      </div>
+
+      <div class="objection-item">
+        <div class="objection-q">
+          <div class="objection-num">03</div>
+          <div>
+            <div class="objection-text">"I'm responsive. I call back same day."</div>
+            <div class="objection-truth">The most dangerous objection — they fully believe it. They don't know what "same day" costs them in a market where 78% of buyers commit to the first agent who responds.</div>
+          </div>
+        </div>
+        <div class="objection-a">
+          <div class="objection-a-label">Content answer</div>
+          <div class="objection-a-text"><strong>Use data as the mirror, not an argument.</strong> "Average response time in real estate: 15 hours. The lead that came in at 2pm Tuesday while you were showing a house — they called two other agents. One answered in 4 minutes. That agent now has your client." Never accuse. Just make the invisible visible.</div>
+        </div>
+      </div>
+
+      <div class="objection-item">
+        <div class="objection-q">
+          <div class="objection-num">04</div>
+          <div>
+            <div class="objection-text">"This will confuse or annoy my clients."</div>
+            <div class="objection-truth">They're picturing a clunky IVR phone tree or an obviously fake bot. They're imagining 2018 technology.</div>
+          </div>
+        </div>
+        <div class="objection-a">
+          <div class="objection-a-label">Content answer</div>
+          <div class="objection-a-text"><strong>Show, don't tell. The demo is the answer.</strong> The free preview exists specifically for this. "Let me show you what the caller actually hears and experiences before you decide anything." One demo kills this objection completely. No amount of explaining will.</div>
+        </div>
+      </div>
+
+      <div class="objection-item">
+        <div class="objection-q">
+          <div class="objection-num">05</div>
+          <div>
+            <div class="objection-text">"I don't know if it's worth the cost."</div>
+            <div class="objection-truth">A math problem disguised as a feeling. Usually appears after other objections dissolve. They haven't done the numbers yet.</div>
+          </div>
+        </div>
+        <div class="objection-a">
+          <div class="objection-a-label">Content answer</div>
+          <div class="objection-a-text"><strong>Do the math on camera.</strong> "One missed solar lead — if it would've closed — is $5,000 to $9,000 in gross profit gone. Add 2–3 referrals that never happen and you're looking at a $15,000–$25,000 miss from a single unanswered call. One missed real estate lead = $7,500+ in lost commission. This system costs less than one lost deal per month. It's not an expense. It's the cheapest insurance you'll ever buy."</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- PILLARS -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">08</span>
+      <h2 class="section-title">Brand pillars</h2>
+    </div>
+    <div class="pillar-grid">
+      <div class="pillar-card">
+        <div class="pillar-num">Pillar 01</div>
+        <div class="pillar-name">The Daytime Gap</div>
+        <div class="pillar-line">"You think you're responsive. Here's what's actually happening while you're doing your job."</div>
+        <div class="pillar-desc">Name the invisible problem. Make it specific and visual. Every agent and installer has this problem — most don't know exactly how bad it is.</div>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-num">Pillar 02</div>
+        <div class="pillar-name">Human first, system second</div>
+        <div class="pillar-line">"You're still the person. The system just makes sure nobody falls through while you're being that person."</div>
+        <div class="pillar-desc">AgentDial respects the human relationship. This isn't automation replacing trust — it's automation protecting the opportunity to build it.</div>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-num">Pillar 03</div>
+        <div class="pillar-name">Systems over hustle</div>
+        <div class="pillar-line">"You don't need to work harder. You need something that doesn't take lunch breaks."</div>
+        <div class="pillar-desc">The answer to missed leads isn't more hours or more stress. It's a system that runs the same at 2pm Tuesday as it does at 11pm Saturday.</div>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-num">Pillar 04</div>
+        <div class="pillar-name">First response wins</div>
+        <div class="pillar-line">"Not the best pitch. Not the lowest price. The first response. Every single time."</div>
+        <div class="pillar-desc">Speed is the product. The data is brutal and consistent. Whoever responds first wins the relationship — regardless of anything else.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- CONTENT FRAMEWORK -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">09</span>
+      <h2 class="section-title">Content framework — 3 videos/week</h2>
+    </div>
+    <div class="content-grid">
+      <div class="content-card">
+        <div class="content-video-num">Video 01 — Recognition</div>
+        <div class="content-fn">Put them in the scene</div>
+        <div class="content-hook">"While you were in that showing, here's what happened."</div>
+        <div class="content-desc">No solution yet. Just the exact moment they're losing money — rendered specifically and honestly. Agent in a showing. Installer on a roof. Lead calling three competitors. They should think: "that's me."</div>
+      </div>
+      <div class="content-card">
+        <div class="content-video-num">Video 02 — Authority</div>
+        <div class="content-fn">Prove you know the system</div>
+        <div class="content-hook">"Here's exactly what happens to a lead at 7pm on a Saturday."</div>
+        <div class="content-desc">A stat, a build, a result, a workflow. Shows Gabriel is a builder not a talker. Shifts the viewer from "relatable guy" to "this person actually knows what they're doing."</div>
+      </div>
+      <div class="content-card">
+        <div class="content-video-num">Video 03 — Offer visible</div>
+        <div class="content-fn">Make the Dial Guard real</div>
+        <div class="content-hook">"You pick up who you can. I pick up who you couldn't."</div>
+        <div class="content-desc">Makes the offer visible through a story or before/after scenario — never a direct pitch. Ends with a single low-pressure CTA. The demo offer is the close, not a hard sell.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- VOICE -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">10</span>
+      <h2 class="section-title">Brand voice — what Gabriel sounds like</h2>
+    </div>
+    <div class="voice-grid">
+      <div>
+        <div class="voice-col-label never">Never say / never do</div>
+        <ul class="voice-list">
+          <li>"AI will transform your business"</li>
+          <li>"Leverage cutting-edge technology"</li>
+          <li>The word "AI" as a magic solution</li>
+          <li>Vague inspiration ("grind never stops")</li>
+          <li>Formal scripted sentences read like essays</li>
+          <li>"In today's video we're going to..."</li>
+          <li>"Make sure to like and subscribe"</li>
+          <li>Talking to "business owners" — always "you"</li>
+          <li>Solving the problem before sitting in the pain</li>
+          <li>Claiming results without specifics</li>
+        </ul>
+      </div>
+      <div>
+        <div class="voice-col-label always">Always do / always sound like</div>
+        <ul class="voice-list">
+          <li>"Virtual receptionist" or "automated system"</li>
+          <li>Short sentences. Then shorter. Then longer to breathe.</li>
+          <li>Specific numbers, real scenarios, real times of day</li>
+          <li>Direct address — always "you," never "agents" or "people like you"</li>
+          <li>Occasional dry humor or self-awareness</li>
+          <li>Agree with the objection before dismantling it</li>
+          <li>Name the problem before offering the solution</li>
+          <li>Build in public — real wins, real setbacks</li>
+          <li>One clear idea per video. Not two. One.</li>
+          <li>Sound like a builder, not a marketer</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="doc-footer">
+    <div class="footer-brand">AgentDial</div>
+    <div class="footer-note">Internal brand document · Gabriel · v1.1</div>
+  </div>
+
+</div>
+</body>
+</html>
